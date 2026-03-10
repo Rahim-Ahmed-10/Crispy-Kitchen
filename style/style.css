@@ -156,6 +156,181 @@
     border-radius: 5px;
 }
 
+/* News-style */
+
+.news-title{
+    text-align: center;
+    margin-top: 90px;
+}
+
+.news-container{
+    display: flex;
+    justify-content: center;
+    padding-top: 60px;
+}
+
+.news-header-content{ 
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.header-title{
+    font-size: 24px;
+    font-weight: 900;
+    color: white;
+    padding-top: 10px;
+}
+
+.header-button{
+    color: white;
+    background-color: brown;
+    padding: 5px;
+}
+
+.header-position{
+    position: absolute;
+    padding: 10px;
+    bottom: 10px;
+    left: 5px;
+}
+
+.header-image img{
+    width: 500px;
+    height: 350px;
+    display: block;
+    transition: transform 0.2s ease;
+}
+
+.header-image img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* News-style-footer */
+.news-footer-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    
+}
+
+
+
+.footer-main{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 10px;
+}
+
+.footer-main p{
+    font-weight: bold;
+}
+
+.news-footer-title{
+    font-weight: 700;
+    font-size: 22px;
+    padding: 10px;
+}
+
+.news-footer-title:hover{
+    color: orangered;
+}
+
+.footer-btn{
+    background-color: rgb(21, 182, 182);
+    padding: 8px;
+    color: white;
+    border-radius: 5px;
+}
+
+/* .news-header-content{
+    overflow: hidden;
+    position: relative;
+     display: block;
+} */
+
+
+.footer-image{
+    width: 335px;
+    height: 250px;
+    overflow: hidden;
+    display: block;
+}
+
+.footer-image img{
+     width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.footer-image img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+/* Footer-style */
+
+.bg-footer-image{
+    width: 100%;
+    height: 300px;
+    background-image: url('/image/classic-old-fashioned-library-space-with-elegant-wooden-interiors.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding-top: 80px;
+    margin-top: 120px;
+}
+
+.footer-title{
+    color: white;
+    padding-left: 60px;
+}
+
+.footer-container{
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 50px;
+    padding: 60px;
+    
+}
+
+.footer-content{
+    align-items: center;
+}
+
+.footer-content h1{
+    margin-bottom: 10px;
+}
+
+.footer-content p{
+    margin-bottom: 10px;
+}
+
+.footer-button{
+    width: 140px;
+    height: 44px;
+    background-color: gray;
+    color: white;
+    border-radius: 8px;
+    padding: 10px;
+    border-style: none;
+    cursor: pointer;
+}
+
+.footer-icones{
+    display: flex;
+    gap: 10px;
+    padding-bottom: 20px;
+}
+
+.footer-icones a{
+    color: white;
+}
+
 
 
 /* Mobile Respoinsibe */
@@ -176,7 +351,7 @@
         margin-bottom: 10px;
 }
 
-    .banner-container{
+    .banner-container,.news-container, .news-footer-container{
         display: grid;
         grid-template-columns: repeat(1fr);
         padding: 10px;
@@ -189,5 +364,18 @@
     .cards-container{
         display: grid;
         grid-template-columns: repeat(1fr);
+    }
+
+    .footer-container{
+        display: grid;
+        grid-template-columns: repeat(1fr);
+    }
+
+    .bg-footer-image{
+        width: 100%;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover;
     }
 }
