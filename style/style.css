@@ -62,17 +62,30 @@
     align-items: center;
     background-color: rgb(231, 225, 225);
     justify-content: space-around;
-   
+    background-image: url("../image/classic-old-fashioned-library-space-with-elegant-wooden-interiors.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
     
 }
 
 .banner-content h1{
-    color: blue;
+    color: white;
     margin-bottom: 10px;
+     overflow: hidden;
+    display: block;
+}
+
+.banner-content h1:hover{
+    color: orangered;
 }
 
 .banner-content p{
-    color: green;
+    color: white;
+}
+
+.banner-content p:hover{
+    color: orangered;
 }
 
 .banner-content i{
@@ -82,6 +95,15 @@
 .banner-image img{
     width: 450px;
     height: 350px;
+    border-radius: 7px;
+    box-shadow: 1px 1px 2px gray;
+     object-fit: cover;
+    transition: transform 0.2s ease;
+}
+
+.banner-image img:hover{
+    transform: scale(1.2);
+    cursor: pointer;
 }
 
 /* card-Style */
